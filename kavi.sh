@@ -1,5 +1,7 @@
-#!/bib/bash
+#!/bin/bash
+
 greet_user() {
-     echo "hello, $1! you are in $2,"
+      echo "Hello, $1! you are in $2."
 }
-greet_user "Alice" "chennai"
+
+greet_user "Alice" "Chennai"
